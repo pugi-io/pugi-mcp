@@ -1,5 +1,7 @@
 # Pugi MCP server
 
+[![Pugi MCP server on mcprush](https://mcprush.com/badge/pugi-mcp/card.svg)](https://mcprush.com/to/pugi-mcp?ref=badge)
+
 Your AI product team: build websites and web apps, design logos, scan sites and repos for security issues, publish.
 
 This is the official MCP server of [Pugi](https://pugi.io) (Pugi Inc.), listed in the official MCP Registry as `io.pugi/pugi`.
