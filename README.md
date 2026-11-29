@@ -43,6 +43,18 @@ This is Pugi's hosted (remote) MCP server: connect any MCP client to it and sign
 | `get_balance` | Shows your plan and remaining credit |
 | `buy_credits_link` | Gives a link a person can open to add credit |
 
+### With an agent API key (5 more)
+
+These tools work with an agent API key (`Authorization: Bearer pugi_agent_...`), for example in Cursor or Claude Code connected with a key. They are listed once the call carries the key, and they come to the Pugi app in ChatGPT and the Pugi connector in Claude later. How to get a key: https://pugi.io/agents.md
+
+| Tool | What it does |
+|---|---|
+| `remix_site` | Copies a catalogue site its owner opened for remixing into a new project |
+| `import_site` | Rebuilds an existing public website, by its address, as a new Pugi site; shows the price first and starts only on confirm |
+| `project_checks` | Pugi's checks of your own project: the security check with its findings and the pentest state; can start a new security check |
+| `project_versions` | The saved versions of your project, newest first, the live one marked |
+| `restore_version` | Makes an earlier version current again as a new version, with the history kept; describes first, restores on confirm |
+
 Every tool carries MCP annotations (read-only, destructive, idempotent, open-world).
 
 ## Connect
@@ -74,6 +86,8 @@ Some clients name the type `http` instead of `streamableHttp`.
 - "Is https://example.com secure? Check its headers and give me a grade."
 - "Check github.com/acme/shop for leaked secrets and vulnerable dependencies."
 - "Make a logo for 'Blue Fern Bakery', warm and hand-drawn, green and cream."
+- With an agent key: "Move https://example.com into Pugi as a new site and tell me the price first."
+- With an agent key: "Show the versions of my bakery site and bring back yesterday's one."
 
 ## Links
 
