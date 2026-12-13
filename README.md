@@ -1,6 +1,7 @@
 # Pugi MCP server
 
 [![Pugi MCP server on mcprush](https://mcprush.com/badge/pugi-mcp/card.svg)](https://mcprush.com/to/pugi-mcp?ref=badge)
+[![E2B for Startups](https://img.shields.io/badge/E2B_for_Startups-member-FF3001?labelColor=000000&style=flat)](https://e2b.dev/startups)
 
 Your AI product team: build websites and web apps, design logos, scan sites and repos for security issues, publish.
 
