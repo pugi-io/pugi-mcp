@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pugi",
+  "version": "1.0.0",
+  "description": "Pugi builds websites and web apps, makes logos, publishes, and checks sites and public GitHub repositories for security issues. Sign in with your Pugi account.",
+  "author": { "name": "Pugi Inc.", "email": "support@pugi.io", "url": "https://pugi.io" },
+  "homepage": "https://pugi.io",
+  "repository": "https://github.com/pugi-io/pugi-mcp",
+  "license": "MIT",
+  "keywords": ["website builder", "web app", "logo", "publish", "security check", "small business", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": { "servers": { "pugi": { "trust": "untrusted" } } }
+  }
+}
